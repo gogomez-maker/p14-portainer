@@ -1,0 +1,6 @@
+services:
+  web:
+    image: nginx:1.26-alpine
+    restart: unless-stopped
+    ports:
+      - "8094:80"
